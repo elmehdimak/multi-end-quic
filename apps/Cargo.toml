@@ -1,0 +1,52 @@
+[package]
+name = "quiche_apps"
+version = "0.1.0"
+authors = ["Lucas Pardue <lucaspardue.24.7@gmail.com>"]
+edition = { workspace = true }
+repository = { workspace = true }
+license = { workspace = true }
+keywords = { workspace = true }
+categories = { workspace = true }
+publish = false
+
+[features]
+# Enable quiche's fuzzing mode.
+fuzzing = ["quiche/fuzzing"]
+
+# Enable qlog support.
+qlog = ["quiche/qlog"]
+
+# Use BoringSSL provided by the boring crate.
+boringssl-boring-crate = ["quiche/boringssl-boring-crate"]
+
+# Enable sfv support.
+sfv = ["quiche/sfv"]
+
+# Enable dhat heap profiling.
+dhat-heap = ["dep:dhat"]
+
+default = ["qlog", "sfv"]
+
+[dependencies]
+dhat = { version = "0.3", optional = true }
+docopt = "1"
+env_logger = { workspace = true }
+libc = { workspace = true }
+log = { workspace = true }
+mio = { workspace = true, features = ["net", "os-poll"] }
+nix = { workspace = true, features = ["net", "socket", "uio"] }
+octets = { workspace = true }
+quiche = { workspace = true }
+ring = { workspace = true }
+url = { workspace = true }
+slab = "0.4"
+itertools = "0.10"
+bincode = "1"
+scraper = "=0.24.0"
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "logging"] }
+
+
+either = "1.13"
+
+[lib]
+crate-type = ["lib"]
