@@ -40,7 +40,7 @@ quiche = { workspace = true }
 ring = { workspace = true }
 url = { workspace = true }
 slab = "0.4"
-itertools = "0.10"
+itertools = "0.15"
 bincode = "1"
 scraper = "=0.24.0"
 rustls = { version = "0.23", default-features = false, features = ["ring", "std", "logging"] }
