@@ -82,7 +82,7 @@ serde-big-array = "0.5.1"
 bincode = "1"
 
 [target."cfg(windows)".dependencies]
-windows-sys = { version = "0.59", features = [
+windows-sys = { version = "0.101", features = [
   "Win32_Networking_WinSock",
   "Win32_Security_Cryptography",
 ] }
