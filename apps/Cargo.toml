@@ -42,7 +42,7 @@ url = { workspace = true }
 slab = "0.4"
 itertools = "0.10"
 bincode = "1"
-scraper = "=0.24.0"
+scraper = "=0.29.0"
 rustls = { version = "0.23", default-features = false, features = ["ring", "std", "logging"] }
 
 
